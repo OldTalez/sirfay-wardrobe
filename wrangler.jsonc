@@ -1,0 +1,10 @@
+{
+  // LEARNING NOTE: tells Cloudflare to run the wardrobe as a "Worker" (a small program at Cloudflare's edge).
+  // The app itself is static (index.html and friends, packed into the Worker by cloudflare/build.mjs).
+  // The list (data.json) and the item photos (photos/*.json) are NOT packed in: the Worker fetches them live from
+  // this GitHub repo, because the app saves changes by committing to GitHub. So a save shows up without a redeploy.
+  "name": "sirfay-wardrobe",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-10-01",
+  "build": { "command": "node cloudflare/build.mjs" }
+}

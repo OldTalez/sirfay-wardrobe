@@ -1,6 +1,8 @@
 # SirFay Wardrobe
 
-Shopping list for SirFay: https://oldtalez.github.io/sirfay-wardrobe/ (opens offline after the first visit).
+Shopping list for SirFay: https://sirfay-wardrobe.essienkennedy503.workers.dev (opens offline after the first visit). It also still runs on GitHub Pages at https://oldtalez.github.io/sirfay-wardrobe/ until the Board retires that copy.
+
+Hosting (Board, 2026-12-05): on Cloudflare as a Worker (`wrangler.jsonc`, `cloudflare/`). The app files are packed into the Worker; `data.json` and `photos/*.json` are fetched live from this repo's `main` branch, so a save from a phone shows up with no redeploy. Deploy: `npx wrangler deploy`.
 
 - `index.html`: the app. It loads `data.json` (the list) and `photos/<id>.json` (each item's photos).
 - Phones with a GitHub key (Add, "Save changes to the website") save ticks, prices, items and photos here by
