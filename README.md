@@ -1,6 +1,6 @@
 # SirFay Wardrobe
 
-Shopping list for SirFay: https://sirfay-wardrobe.essienkennedy503.workers.dev (opens offline after the first visit). It also still runs on GitHub Pages at https://oldtalez.github.io/sirfay-wardrobe/ until the Board retires that copy.
+Shopping list for SirFay: https://sirfay-wardrobe.essienkennedy503.workers.dev (opens offline after the first visit). The old GitHub Pages address (oldtalez.github.io/sirfay-wardrobe) is retired (Board, 2026-12-05); unpublish it in the repo's Settings, Pages.
 
 Hosting (Board, 2026-12-05): on Cloudflare as a Worker (`wrangler.jsonc`, `cloudflare/`). The app files are packed into the Worker; `data.json` and `photos/*.json` are fetched live from this repo's `main` branch, so a save from a phone shows up with no redeploy. Deploy: `npx wrangler deploy`.
 
